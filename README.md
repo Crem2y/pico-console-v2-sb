@@ -37,7 +37,7 @@ The bridge uses a small transport abstraction consisting of `readable`, `read`, 
 
 ## Requirements
 ### Hardware
-- [pico-console-v2-pcb](https://github.com/Crem2y/pico-console-v2-pcb)
+- [pico-console-v2-pcb](https://github.com/Crem2y/pico-console-v2-pcb) - `v2.0.0` or later
 
 ## How to build & upload firmware
 
