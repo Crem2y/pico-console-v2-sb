@@ -1,5 +1,6 @@
 #include "bridge_control.hpp"
 #include "bridge_protocol.hpp"
+#include "bridge_commands.h"
 
 extern bridgeProtocol Bridge;
 

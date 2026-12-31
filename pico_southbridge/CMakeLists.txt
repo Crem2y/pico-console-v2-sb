@@ -39,6 +39,10 @@ include(pico_extras_import.cmake)
 
 project(pico_southbridge C CXX ASM)
 
+set(SW_VERSION_MAJOR 1)
+set(SW_VERSION_MINOR 0)
+set(SW_VERSION_PATCH 3)
+
 # clock setup. if changed, you must (re)configure the cmake.
 #add_compile_definitions(SYS_CLK_MHZ=200) # set clock to 200MHz (RP2040 maximum clock)
 add_compile_definitions(SYS_CLK_MHZ=150) # set clock to 150MHz (RP2350 default clock)
@@ -50,6 +54,7 @@ add_executable(${PROJECT_NAME}
 )
 
 add_subdirectory(common)
+add_subdirectory(lib)
 add_subdirectory(driver)
 add_subdirectory(middleware)
 
@@ -62,8 +67,20 @@ target_link_libraries(${PROJECT_NAME}
   pico_multicore
   pico_bootsel_via_double_reset # Double tap reset into bootrom
   common
+  lib
   driver
   middleware
+)
+
+target_compile_definitions(${PROJECT_NAME} PRIVATE
+  SW_VERSION_MAJOR=${SW_VERSION_MAJOR}
+  SW_VERSION_MINOR=${SW_VERSION_MINOR}
+  SW_VERSION_PATCH=${SW_VERSION_PATCH}
+)
+
+pico_set_program_version(
+    ${PROJECT_NAME}
+    "${SW_VERSION_MAJOR}.${SW_VERSION_MINOR}.${SW_VERSION_PATCH}"
 )
 
 target_link_options(${PROJECT_NAME} PRIVATE

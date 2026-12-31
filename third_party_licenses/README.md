@@ -24,3 +24,8 @@
 
     - **pico-playgrounds**, licensed under the **BSD 3-Clause License**.  
     See `pico-playgrounds-BSD-3-Clause.txt`.
+
+---
+
+- **bridge-protocol** (by Crem2y), licensed under the **MIT License**.  
+  See `bridge-protocol-MIT.txt`.

@@ -1,3 +1,3 @@
 #pragma once
 
-#define ENABLE_JOYSTICK 0
+#define ENABLE_JOYSTICK 1

@@ -8,6 +8,7 @@
 
 // common
 #include "common.h"
+#include "bridge_commands.h"
 
 // drivers
 // #include "uart_log.h"

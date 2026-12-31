@@ -1,5 +1,6 @@
 #include "ir_link.hpp"
 #include "bridge_protocol.hpp"
+#include "bridge_commands.h"
 
 #include "ir_link_nec.h"
 #include <stdio.h> //for test
